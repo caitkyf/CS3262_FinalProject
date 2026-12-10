@@ -1,0 +1,5 @@
+# Tested together under Python 3.12
+numpy==2.2.6
+pandas==2.2.3
+matplotlib==3.10.8
+notebook==7.6.6
